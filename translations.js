@@ -135,6 +135,7 @@ const translations = {
             }
         },
         footer: {
+            contact: "Contato:",
             store: "Loja:",
             copy: "© 2026",
             terms: "Termos de Uso",
@@ -157,7 +158,7 @@ const translations = {
             sec6Title: "6. Links externos",
             sec6P1: "Este site contém links para plataformas de terceiros, como Jinxxy e YouTube, que possuem seus próprios termos e políticas.",
             contactTitle: "Contato",
-            contactText: "Em caso de dúvidas, use o contato de suporte disponível na página da loja no Jinxxy.",
+            contactText: "Em caso de dúvidas, entre em contato pelo e-mail:",
             updateTitle: "Última atualização",
             updateDate: "11 de dezembro de 2026"
         },
@@ -171,11 +172,11 @@ const translations = {
             sec3Title: "3. Armazenamento local",
             sec3P1: "O site salva no seu navegador apenas suas preferências: idioma escolhido e ativação dos efeitos do mouse. Essas informações não saem do seu dispositivo.",
             sec4Title: "4. Serviços de terceiros",
-            sec4P1: "Para funcionar, o site carrega fontes do Google Fonts, bibliotecas do jsDelivr e do jQuery e imagens dos produtos hospedadas pela Jinxxy. Esses serviços podem registrar dados técnicos, como endereço IP, conforme suas próprias políticas.",
+            sec4P1: "Para funcionar, o site carrega fontes do Google Fonts, bibliotecas do jsDelivr e imagens dos produtos hospedadas pela Jinxxy. Esses serviços podem registrar dados técnicos, como endereço IP, conforme suas próprias políticas.",
             sec5Title: "5. Seus direitos",
             sec5P1: "Você pode apagar as preferências salvas a qualquer momento limpando os dados do site no seu navegador.",
             contactTitle: "Contato",
-            contactText: "Em caso de dúvidas, use o contato de suporte disponível na página da loja no Jinxxy.",
+            contactText: "Em caso de dúvidas, entre em contato pelo e-mail:",
             updateTitle: "Última atualização",
             updateDate: "11 de dezembro de 2026"
         },
@@ -187,9 +188,11 @@ const translations = {
             sec2Title: "2. Armazenamento local",
             sec2P1: "Usamos o armazenamento local do navegador (localStorage e sessionStorage) apenas para lembrar seu idioma, a preferência de efeitos do mouse e exibir a animação de transição entre páginas.",
             sec3Title: "3. Terceiros",
-            sec3P1: "Serviços externos carregados pelo site (Google Fonts, jsDelivr, jQuery e Jinxxy) e os sites para onde os links levam podem usar seus próprios cookies, conforme suas políticas.",
+            sec3P1: "Serviços externos carregados pelo site (Google Fonts, jsDelivr e Jinxxy) e os sites para onde os links levam podem usar seus próprios cookies, conforme suas políticas.",
             sec4Title: "4. Como gerenciar",
             sec4P1: "Você pode apagar ou bloquear o armazenamento local e os cookies nas configurações do seu navegador. O site continuará funcionando, apenas sem lembrar suas preferências.",
+            contactTitle: "Contato",
+            contactText: "Em caso de dúvidas, entre em contato pelo e-mail:",
             updateTitle: "Última atualização",
             updateDate: "11 de dezembro de 2026"
         }
@@ -330,6 +333,7 @@ const translations = {
             }
         },
         footer: {
+            contact: "Contact:",
             store: "Store:",
             copy: "© 2026",
             terms: "Terms of Use",
@@ -352,7 +356,7 @@ const translations = {
             sec6Title: "6. External links",
             sec6P1: "This website links to third-party platforms such as Jinxxy and YouTube, which have their own terms and policies.",
             contactTitle: "Contact",
-            contactText: "If you have questions, use the support contact on the Jinxxy store page.",
+            contactText: "If you have questions, contact us by email:",
             updateTitle: "Last updated",
             updateDate: "December 11, 2026"
         },
@@ -366,11 +370,11 @@ const translations = {
             sec3Title: "3. Local storage",
             sec3P1: "The website only saves your preferences in your browser: chosen language and whether mouse effects are on. This information never leaves your device.",
             sec4Title: "4. Third-party services",
-            sec4P1: "To work, the website loads fonts from Google Fonts, libraries from jsDelivr and jQuery, and product images hosted by Jinxxy. These services may log technical data, such as IP address, under their own policies.",
+            sec4P1: "To work, the website loads fonts from Google Fonts, libraries from jsDelivr, and product images hosted by Jinxxy. These services may log technical data, such as IP address, under their own policies.",
             sec5Title: "5. Your rights",
             sec5P1: "You can delete saved preferences at any time by clearing this website's data in your browser.",
             contactTitle: "Contact",
-            contactText: "If you have questions, use the support contact on the Jinxxy store page.",
+            contactText: "If you have questions, contact us by email:",
             updateTitle: "Last updated",
             updateDate: "December 11, 2026"
         },
@@ -382,9 +386,11 @@ const translations = {
             sec2Title: "2. Local storage",
             sec2P1: "We use browser storage (localStorage and sessionStorage) only to remember your language, your mouse effects preference and to show the page transition animation.",
             sec3Title: "3. Third parties",
-            sec3P1: "External services loaded by the website (Google Fonts, jsDelivr, jQuery and Jinxxy) and the sites that links lead to may use their own cookies under their policies.",
+            sec3P1: "External services loaded by the website (Google Fonts, jsDelivr and Jinxxy) and the sites that links lead to may use their own cookies under their policies.",
             sec4Title: "4. How to manage",
             sec4P1: "You can delete or block local storage and cookies in your browser settings. The website will keep working, just without remembering your preferences.",
+            contactTitle: "Contact",
+            contactText: "If you have questions, contact us by email:",
             updateTitle: "Last updated",
             updateDate: "December 11, 2026"
         }
